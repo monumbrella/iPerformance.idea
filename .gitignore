@@ -1,0 +1,110 @@
+# GitHub Copilot
+# .gitignore for general development (Windows, VS/VSCode, .NET, Node, Python, macOS, JetBrains)
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Visual Studio / .NET
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.vcxproj.user
+*.ide.*
+*.cache
+bin/
+obj/
+TestResults/
+*.ncrunch*
+*.vsconfig
+# Rider
+.idea/
+.idea/*
+*.iml
+
+# Visual Studio Code
+.vscode/
+.history/
+
+# NuGet
+*.nupkg
+# The packages folder can be ignored because of Package Restore
+**/packages/*
+!**/packages/build/*.targets
+!**/packages/build/*.props
+
+# Rider caches
+.idea/
+*.iws
+*.ipr
+*.iml
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnp.*
+.pnp.js
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+env/
+venv/
+ENV/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Logs
+*.log
+
+# Build outputs
+dist/
+build/
+release/
+
+# Coverage
+coverage/
+coverage.*.xml
+*.lcov
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Docker
+docker-compose.override.yml
+docker-compose.*.yml
+
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+
+# Others
+*.tmp
+*.bak
+*.swp
+*.swo
+*.backup
+
+# Ignore JetBrains IDE directories
+.idea/
+.idea/*
+
+# Allow checking in specific files (examples)
+!/.gitignore
